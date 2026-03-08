@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap');
+
+:root {
+  --obsidian: #0c0c0f;
+  --deep: #111116;
+  --surface: #16161d;
+  --card: #1c1c26;
+  --card-hover: #222230;
+  --border: rgba(255,255,255,0.07);
+  --border-accent: rgba(212,175,55,0.3);
+  --gold: #d4af37;
+  --gold-light: #f0d060;
+  --gold-dim: rgba(212,175,55,0.12);
+  --text: #f0ede6;
+  --text-muted: #7a7890;
+  --text-dim: #4a4860;
+  --danger: #e05a5a;
+  --success: #4caf7d;
+  --radius: 14px;
+  --shadow: 0 8px 40px rgba(0,0,0,0.6);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background-color:var(--obsidian);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  font-weight:400;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+input,select,textarea,button{font-family:'DM Sans',sans-serif;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:var(--deep);}
+::-webkit-scrollbar-thumb{background:var(--border-accent);border-radius:3px;}
+::selection{background:var(--gold-dim);color:var(--gold-light);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 0 0 rgba(212,175,55,0.25);}50%{box-shadow:0 0 0 6px rgba(212,175,55,0);}}
+@keyframes spinnerRing{to{transform:rotate(360deg);}}
+
+.anim-fadeup{animation:fadeUp 0.45s ease both;}
+.anim-fadein{animation:fadeIn 0.35s ease both;}
